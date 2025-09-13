@@ -1,24 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="13122.16" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="13104.12"/>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
-        <!--View Controller-->
+        <!--Home View Controller-->
         <scene sceneID="tne-QT-ifu">
             <objects>
-                <viewController id="BYZ-38-t0r" customClass="ViewController" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController id="BYZ-38-t0r" customClass="HomeViewController" customModule="first_App" customModuleProvider="target" sceneMemberID="viewController">
                     <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
-                        <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
-                        <color key="backgroundColor" xcode11CocoaTouchSystemColor="systemBackgroundColor" cocoaTouchSystemColor="whiteColor"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Hello World" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dxv-9C-xcr">
+                                <rect key="frame" x="145.66666666666666" y="118" width="102" height="24"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                                <color key="textColor" systemColor="systemPinkColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="d1x-lc-Ps1">
+                                <rect key="frame" x="147" y="408.66666666666669" width="99" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Edit Label"/>
+                                <connections>
+                                    <action selector="editLabelButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="bEl-vd-UDI"/>
+                                </connections>
+                            </button>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="ybl-US-VcN">
+                                <rect key="frame" x="0.0" y="750" width="393" height="34"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits"/>
+                            </textField>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rri-3s-Ki6">
+                                <rect key="frame" x="154.33333333333334" y="467.66666666666669" width="84.666666666666657" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Button2"/>
+                                <connections>
+                                    <action selector="editLabelButton2:" destination="BYZ-38-t0r" eventType="touchUpInside" id="D3v-ve-JYK"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qt0-tb-NPb">
+                                <rect key="frame" x="154" y="526.66666666666663" width="85" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Button3"/>
+                                <connections>
+                                    <action selector="editLabelButton3:" destination="BYZ-38-t0r" eventType="touchUpInside" id="G2e-3c-nm5"/>
+                                </connections>
+                            </button>
+                        </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemGray2Color"/>
+                        <constraints>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="ybl-US-VcN" secondAttribute="bottom" id="1yN-LM-g5d"/>
+                            <constraint firstItem="rri-3s-Ki6" firstAttribute="top" secondItem="d1x-lc-Ps1" secondAttribute="bottom" constant="24" id="2Vu-Qo-fX7"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="ybl-US-VcN" secondAttribute="trailing" id="9g0-Gy-oPI"/>
+                            <constraint firstItem="d1x-lc-Ps1" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="9h4-2c-HfT"/>
+                            <constraint firstItem="qt0-tb-NPb" firstAttribute="top" secondItem="rri-3s-Ki6" secondAttribute="bottom" constant="24" id="DuV-Tn-3Gx"/>
+                            <constraint firstItem="ybl-US-VcN" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="EL1-4S-M5v"/>
+                            <constraint firstItem="d1x-lc-Ps1" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="FjG-Q3-3om"/>
+                            <constraint firstItem="rri-3s-Ki6" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="YEh-Md-gft"/>
+                            <constraint firstItem="dxv-9C-xcr" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" id="YMy-xI-LxM"/>
+                            <constraint firstItem="qt0-tb-NPb" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="a2j-DZ-5Bd"/>
+                            <constraint firstItem="dxv-9C-xcr" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="dSS-Rk-IeH"/>
+                        </constraints>
                     </view>
+                    <connections>
+                        <outlet property="editLabelButton" destination="d1x-lc-Ps1" id="JS4-2K-8Re"/>
+                        <outlet property="editLabelButton2" destination="rri-3s-Ki6" id="qpY-tR-6DG"/>
+                        <outlet property="editLabelButton3" destination="qt0-tb-NPb" id="vAa-Jb-eno"/>
+                        <outlet property="titleLabel" destination="dxv-9C-xcr" id="fLy-Lx-sUu"/>
+                        <outlet property="userTextFieldOutlet" destination="ybl-US-VcN" id="bss-QD-8l6"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
+            <point key="canvasLocation" x="112.21374045801527" y="-2.1126760563380285"/>
         </scene>
     </scenes>
+    <resources>
+        <systemColor name="systemGray2Color">
+            <color red="0.68235294117647061" green="0.68235294117647061" blue="0.69803921568627447" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemPinkColor">
+            <color red="1" green="0.17647058823529413" blue="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
 </document>
